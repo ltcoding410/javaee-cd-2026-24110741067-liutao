@@ -52,6 +52,7 @@ mvn spring-boot:run
 | 文档 | 内容 |
 | --- | --- |
 | [docs/README.md](docs/README.md) | 文档索引、状态与维护约定 |
+| [需求文档](docs/需求文档.md) | 范围、角色权限、功能与业务规则编号、验收标准与未实现清单 |
 | [快速开始](docs/快速开始.md) | 环境要求、启动命令、端口表 |
 | [配置说明](docs/配置说明.md) | 环境变量与端口矩阵 |
 | [DEPLOY.md](DEPLOY.md) | 部署唯一来源：Docker Compose 与 Ubuntu 裸机 + Nginx 两条从零路径 |
@@ -59,7 +60,10 @@ mvn spring-boot:run
 | [接口与接入说明](docs/接口与接入说明.md) | 接口路径、字段、错误码 |
 | [注册登录与本地联调](docs/注册登录与本地联调.md) | 认证实现与联调排障 |
 | [测试与验收](docs/测试与验收.md) | 测试命令与验收清单 |
+| [AI_LOG](docs/AI_LOG.md) | AI 协作记录：按提交记录参与阶段、产出分布与人工复核边界 |
 | [实验报告](docs/实验报告/) | 课程实验一至八的 Word 报告（.docx，归档材料） |
+
+[需求文档](docs/需求文档.md)回答"要什么、做到哪一步"，[AI_LOG](docs/AI_LOG.md)回答"谁做的、怎么验的"：两份文档都以实际代码、Flyway V1–V5 与提交记录为对照，不描述仓库中不存在的能力。文档之间遵守单一来源约定，见[docs/README.md](docs/README.md)。
 
 [DESIGN.md](DESIGN.md) 记录页面视觉与交互约定，[PRODUCT.md](PRODUCT.md) 记录产品定位。
 
