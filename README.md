@@ -107,7 +107,7 @@ cd backend
 mvn test
 ```
 
-前端构建产物为仓库根目录 `dist/`（`index.html` + `assets/`）。后端测试使用 H2 内存库，共 5 个测试类，明细见[测试与验收](docs/测试与验收.md)。
+前端构建产物为仓库根目录 `dist/`（`index.html` + `assets/`）。后端测试使用 H2 内存库，共 6 个测试类，明细见[测试与验收](docs/测试与验收.md)。
 
 ## 部署
 
